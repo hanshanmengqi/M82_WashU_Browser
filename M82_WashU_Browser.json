@@ -127,14 +127,14 @@
       "type": "refbed",
       "name": "M82 genes",
       "url": "https://raw.githubusercontent.com/hanshanmengqi/M82_WashU_Browser/main/M82.genes.refbed.gz",
-      "options": { "categoryColors": { "coding": "rgb(0,60,179)", "nonCoding": "rgb(0,128,0)", "pseudo": "rgb(230,0,172)", "problem": "rgb(255,0,0)", "other": "rgb(128,128,128)" } }
+      "options": { "searchIndex": "https://raw.githubusercontent.com/hanshanmengqi/M82_WashU_Browser/main/M82.genes.refbed.gz.names.tsv.gz", "categoryColors": { "coding": "rgb(0,60,179)", "nonCoding": "rgb(0,128,0)", "pseudo": "rgb(230,0,172)", "problem": "rgb(255,0,0)", "other": "rgb(128,128,128)" } }
     }],
     "annotationTracks": { "Genes": [{
       "name": "M82 genes",
       "label": "M82 Liftoff gene models",
       "filetype": "refbed",
       "url": "https://raw.githubusercontent.com/hanshanmengqi/M82_WashU_Browser/main/M82.genes.refbed.gz",
-      "options": { "categoryColors": { "coding": "rgb(0,60,179)", "nonCoding": "rgb(0,128,0)", "pseudo": "rgb(230,0,172)", "problem": "rgb(255,0,0)", "other": "rgb(128,128,128)" } }
+      "options": { "searchIndex": "https://raw.githubusercontent.com/hanshanmengqi/M82_WashU_Browser/main/M82.genes.refbed.gz.names.tsv.gz", "categoryColors": { "coding": "rgb(0,60,179)", "nonCoding": "rgb(0,128,0)", "pseudo": "rgb(230,0,172)", "problem": "rgb(255,0,0)", "other": "rgb(128,128,128)" } }
     }] }
   }
 ]
